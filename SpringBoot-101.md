@@ -1,6 +1,3 @@
-
-# SpringBoot 101
-
 ## Features of SpringBoot
 
 Two pillars on which SpringBoot stands :-

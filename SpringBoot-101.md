@@ -236,5 +236,38 @@ return new ArrayList<>();
 ```
 
 
+# SpringBoot Database Connectivity
+
+For Performing any DDL and DML operations
+
+***DDL - Data Definition Language*** - Working on schema - index , alter , create new table
+
+***DML - Data Manipulation Language*** - insert into , update, delete
+
+Create CRUD api for a Shopping Cart
+
+```bash
+Connection connection = DriverManager.getConnection("jdbc:mysql://localhost:3306/jdbl-23","root","");
+
+Statement statement = connection.createStatement(); //Create empty statement
+
+statement.executeQuery("select * from test where id =1");
+
+```
+
+
+```bash
+//Giving id as 10 does not make any sense as userequestbody does not accept argument as id
+{
+    "firstName":"Old",
+    "lastName":"Singh",
+    "email":"ac123@google.com",
+    "age":80,
+    "id":20
+}
+```
+
+
+
 
 

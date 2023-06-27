@@ -1,5 +1,4 @@
 
-# Hibernates
 
 Spring JPA is a contract and the implementation of the functionality is written in hibernates. If you dont use JPA you have to micro manage the things like create connection ,close connection ,execute query, etc. You should include driver as with hibernates instead of manually writing the query hibernates writes the query for you.
 
